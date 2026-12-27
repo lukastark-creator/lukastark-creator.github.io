@@ -515,6 +515,11 @@ h1 span { display: block; }
 /* Trailer: always 16:9, layered over the cover. */
 .is-player video, .is-player iframe { position: absolute; inset: 0; width: 100%; height: 100%; border: 0; }
 .is-player iframe, .is-player .is-playing { background: #000; }
+/* Vertical Shorts: a tall player in the middle of a plain dark band. */
+.is-player.is-vertical { aspect-ratio: auto; height: clamp(300px, 56vh, 540px); }
+.is-vertical iframe { left: 50%; right: auto; width: auto; aspect-ratio: 9 / 16; transform: translateX(-50%); }
+.is-vertical > svg, .is-vertical > img { display: none; }
+.trailer-warning { padding: 10px 20px; border-bottom: 1px solid var(--line); color: var(--muted); font-size: 0.8125rem; }
 .trailer-note {
   position: absolute; left: 14px; bottom: 14px; padding: 7px 12px;
   border: 1px solid var(--line-strong); border-radius: 999px;

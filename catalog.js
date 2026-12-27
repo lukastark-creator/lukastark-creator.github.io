@@ -31,6 +31,8 @@
       itchUrl: "https://..."         Adds an "Also on itch.io" button in the modal.
       trailerVideo: "assets/x.mp4"   Trailer player in the modal and a badge on the card.
       youtubeEmbedUrl: "https://..." Same, from YouTube. Used instead of trailerVideo.
+                                     Keep "/shorts/" in the link for vertical videos.
+      trailerNote: "..."             Small warning under the player.
       accent: "#2CE6FF"              Colour of the fallback artwork and small details.
       art: "widgets"                 Fallback artwork: "widgets", "dose", "ridge", "swarm" or "orbit".
 
@@ -148,7 +150,8 @@ window.SITE_CATALOG = {
       /* TRAILER. The MP4 plays until youtubeEmbedUrl has a link, then YouTube
          is used instead. Any YouTube link to the video works. */
       trailerVideo: "assets/red-dose-trailer.mp4",
-      youtubeEmbedUrl: "",   // <-- PASTE A YOUTUBE LINK HERE, e.g. "https://youtu.be/XXXXXXXXXXX"
+      youtubeEmbedUrl: "https://www.youtube.com/shorts/41KiAHdR1tk",   // "/shorts/" links get a vertical player
+      trailerNote: "Trailer contains flashing lights, blood and gore.",
 
       // itchUrl: "https://lukastark-creator.itch.io/red-dose",   // <-- remove the two slashes at the start once the itch.io page is live
       primaryCta: { label: "Get It on Ko-fi (Free)", url: "https://ko-fi.com/s/1dac9c892e" },

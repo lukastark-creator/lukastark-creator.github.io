@@ -379,6 +379,8 @@
     var box = cover(project, true);
     var id = youtubeId(project);
     box.classList.add("is-player");
+    if (id && /\/shorts\//.test(project.youtubeEmbedUrl)) box.classList.add("is-vertical");
+    if (calm.matches) autoplay = false;                         /* they press play themselves */
 
     if (id) {
       box.append(el("iframe", {
@@ -454,6 +456,7 @@
       close,
       el("div", { class: "modal-scroll" },
         hasTrailer(project) ? player(project, autoplay) : cover(project, true),
+        hasTrailer(project) && project.trailerNote ? el("p", { class: "trailer-warning" }, project.trailerNote) : null,
         el("div", { class: "modal-text" },
           meta(project),
           el("h2", { id: "modal-title" }, project.title),
