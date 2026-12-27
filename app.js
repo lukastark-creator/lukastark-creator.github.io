@@ -229,11 +229,12 @@
     return "--accent:" + project.accent + ";--accent-rgb:" + [n >> 16, (n >> 8) & 255, n & 255].join(", ");
   }
 
-  function isSoon(project) { return /soon/i.test(project.status || ""); }
+  /* Accent border and badge: asked for in the catalog, or not released yet. */
+  function isAccented(project) { return Boolean(project.highlight) || /soon/i.test(project.status || ""); }
 
   function badge(project) {
     var status = project.status || "";
-    var look = /live/i.test(status) ? " is-live" : isSoon(project) ? " is-soon" : "";
+    var look = (/live/i.test(status) ? " is-live" : "") + (isAccented(project) ? " is-accented" : "");
     if (project.featured) return el("span", { class: "badge is-flagship" + look }, "FLAGSHIP • " + status);
     return el("span", { class: "badge" + look }, status);
   }
@@ -266,7 +267,7 @@
       thumb.append(play);
     }
 
-    return el("article", { class: "card" + (project.featured ? " is-featured" : "") + (isSoon(project) ? " is-soon" : ""), style: accentVars(project) },
+    return el("article", { class: "card" + (project.featured ? " is-featured" : "") + (isAccented(project) ? " is-accented" : ""), style: accentVars(project) },
       thumb,
       el("div", { class: "card-body" },
         meta(project),

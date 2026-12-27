@@ -25,6 +25,7 @@
       description: "..."             Longer text for the modal. Without it, the tagline is used.
       subtitle: "..."                Small credit line under the title.
       platform: "Windows PC"         Badge beside the status.
+      highlight: true                Accent-coloured border and status badge.
       secondaryCta: { label, url }   A second button in the modal.
                                      Use action: "trailer" instead of url to play the trailer.
       itchUrl: "https://..."         Adds an "Also on itch.io" button in the modal.
@@ -127,7 +128,9 @@ window.SITE_CATALOG = {
       subtitle: "A Game by Stark",
       category: "games",
       featured: false,
-      status: "COMING SOON",
+      status: "LIVE",
+      highlight: true,
+      price: "Free",
       platform: "Windows PC",
       tagline: "Five people took the red medicine. They stopped dying. Fast-paced zombie FPS with 30 guns, drivable vehicles, 5 bosses, and doubling waves.",
       tags: ["Unity", "Windows PC", "FPS", "30 Guns", "Vehicles", "5 Bosses"],
@@ -136,7 +139,7 @@ window.SITE_CATALOG = {
         "30 distinct weapons (including Hand Railgun and Hellpipe)",
         "Drivable combat vehicles — shoot straight from a motorcycle on the road",
         "5 mutated bosses (from Ghoul and Skinless up to Colossus)",
-        "Standalone Windows PC release — Coming Soon"
+        "Standalone Windows PC download, free or pay what you want"
       ],
       accent: "#E11D48",
       art: "dose",
@@ -147,10 +150,8 @@ window.SITE_CATALOG = {
       trailerVideo: "assets/red-dose-trailer.mp4",
       youtubeEmbedUrl: "",   // <-- PASTE A YOUTUBE LINK HERE, e.g. "https://youtu.be/XXXXXXXXXXX"
 
-      /* ITCH.IO: once the page is live, replace the primaryCta line below with
-         primaryCta: { label: "Follow on itch.io", url: "https://lukastark-creator.itch.io/red-dose" },
-         Until then the button opens your Ko-fi page, so it never hits an error. */
-      primaryCta: { label: "Follow for the Release", url: "https://ko-fi.com/H5Y22D4QM9" },
+      // itchUrl: "https://lukastark-creator.itch.io/red-dose",   // <-- remove the two slashes at the start once the itch.io page is live
+      primaryCta: { label: "Get It on Ko-fi (Free)", url: "https://ko-fi.com/s/1dac9c892e" },
       secondaryCta: { label: "Watch Trailer", action: "trailer" }
     },
 

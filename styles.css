@@ -414,11 +414,11 @@ h1 span { display: block; }
 .cover img { object-fit: cover; opacity: 0; transition: opacity 0.4s; }
 .cover img.is-loaded { opacity: 1; }
 .cover > svg { color: var(--accent); }
-.card.is-soon { border-color: rgba(var(--accent-rgb), 0.4); }
+.card.is-accented { border-color: rgba(var(--accent-rgb), 0.4); }
 
 /* Small pill, with a larger invisible tap area around it. */
 .trailer-badge {
-  position: absolute; z-index: 2; left: 12px; bottom: 12px;
+  position: absolute; z-index: 2; left: 12px; top: 12px;
   display: inline-flex; align-items: center; gap: 6px;
   padding: 7px 12px 7px 10px;
   border: 1px solid var(--line-strong); border-radius: 999px;
@@ -429,7 +429,7 @@ h1 span { display: block; }
 .trailer-badge::before { content: ""; position: absolute; inset: -9px; }
 .trailer-badge .icon { position: static; width: 11px; height: 11px; color: var(--accent); }
 @media (hover: hover) {
-  .card.is-soon:hover, .trailer-badge:hover { border-color: var(--accent); }
+  .card.is-accented:hover, .trailer-badge:hover { border-color: var(--accent); }
 }
 
 .card-body { flex: 1; display: flex; flex-direction: column; gap: 12px; padding: 20px; }
@@ -438,8 +438,8 @@ h1 span { display: block; }
 .badge::before { content: ""; width: 7px; height: 7px; border-radius: 50%; background: var(--dev); }
 .badge.is-live::before { background: var(--live); }
 .badge.is-flagship { padding: 5px 10px; border: 1px solid rgba(242, 92, 67, 0.5); border-radius: 6px; background: rgba(242, 92, 67, 0.12); }
-.badge.is-soon { padding: 5px 10px; border: 1px solid rgba(var(--accent-rgb), 0.65); border-radius: 6px; background: rgba(var(--accent-rgb), 0.16); }
-.badge.is-soon::before { background: var(--accent); }
+.badge.is-accented { padding: 5px 10px; border: 1px solid rgba(var(--accent-rgb), 0.65); border-radius: 6px; background: rgba(var(--accent-rgb), 0.16); }
+.badge.is-accented:not(.is-live)::before { background: var(--accent); }
 .platform { padding: 5px 10px; border: 1px solid var(--line-strong); border-radius: 6px; }
 .price { color: var(--muted); font-size: 0.8125rem; }
 .credit { color: var(--muted); font: 400 0.8125rem/1.4 var(--mono); }
